@@ -31,14 +31,20 @@
         <h1>List of projects team is working on</h1>
         <div class="member">
             <img src='profile-picture-andrea' alt="user-profile">
-            <span>Name: </span><h3>John Doe</h3>
+            <div  id="checking">
+             Hello World
+                
+            </div>
             <hr />
             <span>Role: </span><h3>DevOps engineer</h3>
             <hr />
             <span>Projects: </span><h3>AWS migration, Backup Automation</h3>
         </div>
         <script>
-            console.log("HERE WE GOOOOO.....)
+            console.log("HTML page loaded");
+        
+            const div = document.getElementById("checking");
+            console.log(div.innerText);
         </script>
         <div class="member">
             <img src='profile-picture-ari' alt="user-profile">
